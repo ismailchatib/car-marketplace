@@ -1,0 +1,117 @@
+/* RESET */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  color: #f1f5f9;
+}
+
+/* TITRE */
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #38bdf8;
+}
+
+/* NAVBAR */
+.navbar {
+  background: rgba(15, 23, 42, 0.9);
+  backdrop-filter: blur(10px);
+  padding: 20px;
+  border-radius: 16px;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 25px;
+  border: 1px solid #334155;
+}
+
+/* CARDS */
+.card {
+  background: rgba(30, 41, 59, 0.8);
+  border-radius: 18px;
+  padding: 22px;
+  margin-bottom: 20px;
+  border: 1px solid #334155;
+  box-shadow: 0 0 20px rgba(56, 189, 248, 0.1);
+}
+
+/* INPUTS */
+input, textarea, select {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0 14px;
+  border-radius: 10px;
+  border: 1px solid #334155;
+  background: #0f172a;
+  color: white;
+}
+
+/* BUTTONS */
+button {
+  background: linear-gradient(135deg, #38bdf8, #6366f1);
+  color: white;
+  border: none;
+  padding: 11px 18px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 10px #38bdf8;
+}
+
+/* DELETE */
+.delete-btn {
+  background: linear-gradient(135deg, #ef4444, #b91c1c);
+}
+
+.delete-btn:hover {
+  box-shadow: 0 0 10px red;
+}
+
+/* GRID */
+.car-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+/* CAR CARD */
+.car-card {
+  background: rgba(30, 41, 59, 0.9);
+  border-radius: 18px;
+  padding: 20px;
+  border: 1px solid #334155;
+  transition: 0.3s;
+}
+
+.car-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 20px rgba(56, 189, 248, 0.3);
+}
+
+/* TITRE VOITURE */
+.car-title {
+  font-size: 22px;
+  font-weight: bold;
+  color: #38bdf8;
+}
+
+/* PRIX */
+.price {
+  color: #22c55e;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+/* MESSAGE */
+.message {
+  background: rgba(56, 189, 248, 0.2);
+  padding: 12px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #38bdf8;
+}
